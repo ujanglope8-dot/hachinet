@@ -1,0 +1,6 @@
+{
+  "name": "Hachinet",
+  "description": "Hachinet - ISP & Network Monitoring Management System with Bee Theme",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
